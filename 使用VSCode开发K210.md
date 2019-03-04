@@ -37,15 +37,23 @@
 成功添加工程后的界面
  
 选择工程根目录下的CMakeList.txt文件，添加如下代码。
+
 #set project name
+
 set(PROJ "HELLO_WORLD")
+
 #set toolchain path
+
 set(TOOLCHAIN "D:/kendryte-toolchain/bin")
  
 修改如下位置
+
 add_source_files(src/${PROJ}/*.c src/${PROJ}/*.s src/${PROJ}/*.S src/${PROJ}/*.cpp)
+
 改为
+
 add_source_files(src/*.c src/*.s src/*.S src/*.cpp)
+
 保存
  
  
