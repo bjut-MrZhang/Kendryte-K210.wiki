@@ -17,6 +17,7 @@
  ![](https://github.com/bjut-MrZhang/Kendryte-K210/blob/master/wiki%20sources/pic/6.png)
 
 5、下载K210的最新SDK和demo package
+
 下载地址：https://github.com/kendryte/kendryte-standalone-sdk
           https://github.com/kendryte/kendryte-standalone-demo
 ![](https://github.com/bjut-MrZhang/Kendryte-K210/blob/master/wiki%20sources/pic/7.png)
