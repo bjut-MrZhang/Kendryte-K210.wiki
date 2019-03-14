@@ -12,15 +12,17 @@
 ![](https://github.com/bjut-MrZhang/Kendryte-K210/blob/master/wiki%20sources/pic/4.png)
 下载完成后，解压放到D盘根目录下。
  ![](https://github.com/bjut-MrZhang/Kendryte-K210/blob/master/wiki%20sources/pic/5.png)
-4、	设置环境变量
+4、设置环境变量
  ![](https://github.com/bjut-MrZhang/Kendryte-K210/blob/master/wiki%20sources/pic/6.png)
-5、	下载K210的最新SDK和demo package
+5、下载K210的最新SDK和demo package
+
 下载地址：https://github.com/kendryte/kendryte-standalone-sdk
           https://github.com/kendryte/kendryte-standalone-demo
 ![](https://github.com/bjut-MrZhang/Kendryte-K210/blob/master/wiki%20sources/pic/7.png)
 ![](https://github.com/bjut-MrZhang/Kendryte-K210/blob/master/wiki%20sources/pic/8.png) 
  
-6、	创建新目录，取名“HELLO_WORLD”,拷贝K210的SDK到目录下。
+6、创建新目录，取名“HELLO_WORLD”,拷贝K210的SDK到目录下。
+
  ![](https://github.com/bjut-MrZhang/Kendryte-K210/blob/master/wiki%20sources/pic/9.png)
 
  
