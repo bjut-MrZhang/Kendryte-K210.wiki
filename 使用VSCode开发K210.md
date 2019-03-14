@@ -6,10 +6,10 @@
 下载地址：https://cmake.org/download/
  ![](https://github.com/bjut-MrZhang/Kendryte-K210/blob/master/2.png)
 解压重命名为cmake,放到D盘根目录下
- 
+ ![](https://github.com/bjut-MrZhang/Kendryte-K210/blob/master/3.png)
 3、	下载K210的toolchain和openocd
 下载地址：https://kendryte.com/downloads/
- ![](https://github.com/bjut-MrZhang/Kendryte-K210/blob/master/3.png)
+
 下载完成后，解压放到D盘根目录下。
  
 4、	设置环境变量
