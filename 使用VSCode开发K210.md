@@ -7,12 +7,14 @@
 ![](https://github.com/bjut-MrZhang/Kendryte-K210/blob/master/wiki%20sources/pic/2.png)
 解压重命名为cmake,放到D盘根目录下
 ![](https://github.com/bjut-MrZhang/Kendryte-K210/blob/master/wiki%20sources/pic/3.png)
-3、	下载K210的toolchain和openocd
+3、下载K210的toolchain和openocd
+
 下载地址：https://kendryte.com/downloads/
 ![](https://github.com/bjut-MrZhang/Kendryte-K210/blob/master/wiki%20sources/pic/4.png)
 下载完成后，解压放到D盘根目录下。
  ![](https://github.com/bjut-MrZhang/Kendryte-K210/blob/master/wiki%20sources/pic/5.png)
 4、设置环境变量
+
  ![](https://github.com/bjut-MrZhang/Kendryte-K210/blob/master/wiki%20sources/pic/6.png)
 5、下载K210的最新SDK和demo package
 
