@@ -8,7 +8,6 @@
 解压重命名为cmake,放到D盘根目录下
 ![](https://github.com/bjut-MrZhang/Kendryte-K210/blob/master/wiki%20sources/pic/3.png)
 3、下载K210的toolchain和openocd
-
 下载地址：https://kendryte.com/downloads/
 ![](https://github.com/bjut-MrZhang/Kendryte-K210/blob/master/wiki%20sources/pic/4.png)
 下载完成后，解压放到D盘根目录下。
@@ -17,17 +16,14 @@
 
  ![](https://github.com/bjut-MrZhang/Kendryte-K210/blob/master/wiki%20sources/pic/6.png)
 5、下载K210的最新SDK和demo package
-
 下载地址：https://github.com/kendryte/kendryte-standalone-sdk
           https://github.com/kendryte/kendryte-standalone-demo
 ![](https://github.com/bjut-MrZhang/Kendryte-K210/blob/master/wiki%20sources/pic/7.png)
 ![](https://github.com/bjut-MrZhang/Kendryte-K210/blob/master/wiki%20sources/pic/8.png) 
  
 6、创建新目录，取名“HELLO_WORLD”,拷贝K210的SDK到目录下。
+![](https://github.com/bjut-MrZhang/Kendryte-K210/blob/master/wiki%20sources/pic/9.png)
 
- ![](https://github.com/bjut-MrZhang/Kendryte-K210/blob/master/wiki%20sources/pic/9.png)
-
- 
 打开src文件夹，删除hello_word
  
 拷贝K210的demo 例程gpio_led文件夹中的main.c到HELLO_WORLD工程src文件夹内。
